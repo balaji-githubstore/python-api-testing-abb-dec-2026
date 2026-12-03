@@ -1,0 +1,38 @@
+{
+    "addPet": {
+        "id": 978,
+        "category": {
+            "id": 0,
+            "name": "string"
+        },
+        "name": "doggie",
+        "photoUrls": [
+            "string-978"
+        ],
+        "tags": [
+            {
+                "id": 0,
+                "name": "string"
+            }
+        ],
+        "status": "available"
+    },
+    "updatePet": {
+        "id": 978,
+        "category": {
+            "id": 0,
+            "name": "string"
+        },
+        "name": "doggie-xxxx",
+        "photoUrls": [
+            "string"
+        ],
+        "tags": [
+            {
+                "id": 0,
+                "name": "string"
+            }
+        ],
+        "status": "pending"
+    }
+}
