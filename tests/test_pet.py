@@ -5,6 +5,9 @@ from models.pet_model import Pet
 
 
 def test_add_valid_pet(pet_service):
+
+    # pet_service --> fixture from conftest.py --> creates object for PetService() and return
+
     # load addPet from json as payload
     payload = read_json_value("pet_data.json", "addPet")
 
