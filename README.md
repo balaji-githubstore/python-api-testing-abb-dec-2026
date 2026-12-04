@@ -125,7 +125,6 @@ Welcome to the **python-api-testing-abb-dec-2026** repository! This project demo
 ---
 
 ## 🚀 Getting Started
-
 ### Common Setup Steps (All Branches)
 
 1. **Clone the repository:**
